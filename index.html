@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d3df5">
+  <meta name="description" content="برنتاية Printaya — هدايا مطبوعة وتفاصيل معمولة بحب.">
+  <title>برنتاية | Printaya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">تفاصيلك المميزة تبدأ من هنا ✨ — اطلب بسهولة عبر واتساب</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="برنتاية الرئيسية">
+      <span class="brand-mark">P</span>
+      <span><strong>برنتاية</strong><small>PRINTAYA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#categories">الأقسام</a>
+      <a href="#products">المنتجات</a>
+      <a href="#gallery">من شغلنا</a>
+      <a href="#contact">تواصل معنا</a>
+      <a href="#socialLinks">كل منصاتنا</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="فتح سلة المشتريات">🛒 <span>السلة</span><b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">PRINTAYA • اطبع لحظتك</span>
+        <h1>هدايا تشبهك،<br><em>وتفاصيل تفضل فاكرها.</em></h1>
+        <p>مجات، براويز، تابلوهات، وطباعة حسب طلبك — اختار اللي بتحبه واجمع طلبك في السلة وابعته لنا على واتساب.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">تسوق المنتجات <span>←</span></a>
+          <a class="btn btn-light" href="#gallery">شوف شغلنا</a>
+        </div>
+        <div class="hero-trust"><span>✦ طباعة حسب الطلب</span><span>✦ أفكار هدايا مميزة</span><span>✦ تأكيد سريع على واتساب</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-blob"></div>
+        <div class="floating-note note-top">هدية معمولة بحب ♡</div>
+        <div class="mock-product mug-mock"><div class="mug-handle"></div><span>little<br>moments</span></div>
+        <div class="mock-product frame-mock"><div class="frame-inner"><span>أحلى<br>الذكريات</span><small>♡</small></div></div>
+        <div class="floating-note note-bottom">اصنع لحظتك ✨</div>
+        <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">اكتشف مجموعتنا</span><h2>تسوق حسب <em>القسم</em></h2></div>
+        <p>اختار القسم اللي يناسب فكرتك، وهتلاقي تفاصيل تساعدك تصنع هدية مختلفة.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div><span class="eyebrow">اختيارات برنتاية</span><h2>منتجات <em>مختارة ليك</em></h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="دور على منتج..."></label>
+      </div>
+      <div class="filter-row" id="filterRow"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyProducts" hidden>مفيش منتجات مطابقة للبحث. جرّب كلمة تانية.</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <div><span class="eyebrow">من تنفيذنا</span><h2>شغلنا <em>على أرض الواقع</em></h2></div>
+        <p>نماذج من أفكار الطباعة والهدايا. تقدر تغيّر الصور من لوحة الإدارة.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="cta-band">
+      <div><span class="eyebrow">عندك فكرة مختلفة؟</span><h2>خلّي فكرتك <em>تبقى حقيقة</em></h2><p>ابعتلنا فكرتك أو الصورة اللي حابب تطبعها وهنساعدك تختار الأنسب.</p></div>
+      <a class="btn btn-dark" id="customOrder" href="#">اطلب تصميم خاص على واتساب ↗</a>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div><span class="eyebrow">إحنا قريبين منك</span><h2>تواصل مع <em>برنتاية</em></h2><p>للاستفسار عن الأسعار، المقاسات، أو الطلبات الخاصة، تواصل معنا مباشرة.</p></div>
+      <div class="contact-actions" id="socialLinks">
+        <a class="contact-card" id="whatsappContact" href="https://wa.me/201119220434" target="_blank" rel="noreferrer"><span class="contact-icon whatsapp">◉</span><span><b>واتساب التواصل</b><small>للطلب والاستفسار</small></span><strong>↗</strong></a>
+        <a class="contact-card" id="catalogContact" href="https://wa.me/201119220434" target="_blank" rel="noreferrer"><span class="contact-icon whatsapp">▤</span><span><b>كتالوج الأسعار</b><small>اطلب كتالوج الأسعار عبر واتساب</small></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.facebook.com/share/1CAdBK89Qj/" target="_blank" rel="noreferrer"><span class="contact-icon facebook">f</span><span><b>صفحة الفيسبوك</b><small>تابع صفحة برنتاية</small></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.facebook.com/photo1gallery" target="_blank" rel="noreferrer"><span class="contact-icon facebook">f</span><span><b>حساب الفيسبوك</b><small>شوف حسابنا وأعمالنا</small></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.instagram.com/photo_1_gallery?igsh=MWt1eGswdzk5eDFjZA==" target="_blank" rel="noreferrer"><span class="contact-icon instagram">◎</span><span><b>إنستجرام</b><small>صور وأفكار من شغلنا</small></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://whatsapp.com/channel/0029VbBjc6hLCoX4DaZ2P92a" target="_blank" rel="noreferrer"><span class="contact-icon whatsapp">◉</span><span><b>قناة واتساب</b><small>تابع الجديد والعروض</small></span><strong>↗</strong></a>
+        <a class="contact-card" href="https://www.tiktok.com/@photo2gallery?_t=ZS-8vZHXNdDz50&_r=1" target="_blank" rel="noreferrer"><span class="contact-icon tiktok">♪</span><span><b>تيك توك</b><small>شوف فيديوهات شغلنا</small></span><strong>↗</strong></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">P</span><span><strong>برنتاية</strong><small>PRINTAYA</small></span></a><p>تفاصيل صغيرة، ذكريات كبيرة.</p><button class="admin-link" id="openAdmin">إدارة المنتجات</button><small>© <span id="year"></span> Printaya — جميع الحقوق محفوظة</small></footer>
+
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">طلبك جاهز؟</span><h2>سلة المشتريات <span id="drawerCount">(0)</span></h2></div><button class="icon-button" id="closeCart" aria-label="إغلاق">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="total-row"><span>الإجمالي التقريبي</span><strong id="cartTotal">0 ج.م</strong></div><small>السعر النهائي وتفاصيل التنفيذ يتم تأكيدها عبر واتساب.</small><button class="btn btn-primary full-width" id="checkoutBtn">تأكيد الطلب عبر واتساب ↗</button><button class="text-button" id="continueShopping">متابعة التسوق</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="adminBackdrop" hidden>
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <div class="drawer-head"><div><span class="eyebrow">لوحة بسيطة على هذا الجهاز</span><h2 id="adminTitle">إدارة المنتجات والصور</h2></div><button class="icon-button" id="closeAdmin" aria-label="إغلاق">×</button></div>
+      <div class="admin-warning">تنبيه: هذه النسخة تحفظ التعديلات في متصفح هذا الجهاز فقط. لن تظهر تلقائيًا للزوار الآخرين. انشر المنتجات الافتراضية في ملف <code>products.js</code> لتظهر للجميع، أو نربط الموقع لاحقًا بلوحة إدارة سحابية.</div>
+      <form id="productForm" class="admin-form">
+        <input type="hidden" id="editId">
+        <label>اسم المنتج<input id="productName" required maxlength="90" placeholder="مثال: مج بصورة مخصصة"></label>
+        <div class="form-two"><label>السعر بالجنيه<input id="productPrice" type="number" min="0" step="1" required placeholder="150"></label><label>القسم<select id="productCategory" required></select></label></div>
+        <label>وصف مختصر<input id="productDescription" maxlength="180" placeholder="هدية مميزة حسب طلبك"></label>
+        <label>رابط صورة (اختياري)<input id="productImageUrl" type="url" placeholder="https://..."></label>
+        <label>أو ارفع صورة من جهازك<input id="productImageFile" type="file" accept="image/*"></label>
+        <div class="admin-buttons"><button class="btn btn-primary" type="submit" id="saveProduct">حفظ المنتج</button><button class="btn btn-light" type="button" id="resetProduct">تفريغ الحقول</button></div>
+      </form>
+      <h3 class="admin-list-title">المنتجات الحالية</h3><div id="adminProductList" class="admin-product-list"></div>
+      <div class="admin-export"><button class="btn btn-light" id="exportProducts">تصدير نسخة JSON</button><label class="btn btn-light import-label">استيراد JSON<input id="importProducts" type="file" accept=".json,application/json" hidden></label></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
