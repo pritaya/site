@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://printaya.vercel.app/sitemap.xml
